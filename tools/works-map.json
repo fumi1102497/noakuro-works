@@ -819,6 +819,25 @@
   "note": "非画像除外: item.txt"
  },
  {
+  "folder": "#Snap-on/エクステンションバー/9.5sq/スライド式",
+  "maker": "Snap-on",
+  "id": "snapon-extension-bar-9-5sq-sliding",
+  "title": "エクステンションバーホルダー 9.5sq / スライド式",
+  "model": "",
+  "count": 7,
+  "main": "1.jpg",
+  "files": [
+   "1.jpg",
+   "2.jpg",
+   "3.jpg",
+   "4.jpg",
+   "5.jpg",
+   "6.jpg",
+   "7.jpg"
+  ],
+  "note": ""
+ },
+ {
   "folder": "#Snap-on/エクステンションバー/9.5sq/パープル",
   "maker": "Snap-on",
   "id": "snapon-extension-bar-9-5sq-purple",
@@ -1152,6 +1171,25 @@
    "7.jpg"
   ],
   "note": "非画像除外: item.txt"
+ },
+ {
+  "folder": "#Snap-on/ピックツール/ASAL204B",
+  "maker": "Snap-on",
+  "id": "snapon-pick-tool-asal204b",
+  "title": "ピックツールホルダー ASAL204B",
+  "model": "ASAL204B",
+  "count": 7,
+  "main": "1.jpg",
+  "files": [
+   "1.jpg",
+   "2.jpg",
+   "3.jpg",
+   "4.jpg",
+   "5.jpg",
+   "6.jpg",
+   "7.jpg"
+  ],
+  "note": ""
  },
  {
   "folder": "#Snap-on/ピックツール/SGASA204C",

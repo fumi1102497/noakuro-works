@@ -217,6 +217,20 @@ const WORKS = [
     thumbs: ["images/snapon-extension-bar-6-3sq/01-t.webp", "images/snapon-extension-bar-6-3sq/02-t.webp", "images/snapon-extension-bar-6-3sq/03-t.webp", "images/snapon-extension-bar-6-3sq/04-t.webp", "images/snapon-extension-bar-6-3sq/05-t.webp", "images/snapon-extension-bar-6-3sq/06-t.webp", "images/snapon-extension-bar-6-3sq/07-t.webp", "images/snapon-extension-bar-6-3sq/08-t.webp"]
   },
   {
+    id: "snapon-extension-bar-9-5sq-sliding",
+    makers: [{"maker": "Snap-on", "model": "206AFX"}, {"maker": "Snap-on", "model": "206AFXW"}, {"maker": "Snap-on", "model": "206AFXWP"}],
+    title: "エクステンションバーホルダー 3/8 2段スライド式",
+    category: "extension",
+    status: "販売中",
+    target: "Snap-on 206AFX / 206AFXW / 206AFXWP",
+    summary: "3/8のエクステンションバーを3セット分、上下2段に収納するホルダーです。上段を左右に動かして下段を取り出せます。",
+    specs: ["差込角 3/8", "2段式で3セット収納", "上段は左右にスライド（ボールベアリング式）"],
+    image: "images/snapon-extension-bar-9-5sq-sliding/01.webp",
+    thumb: "images/snapon-extension-bar-9-5sq-sliding/01-t.webp",
+    images: ["images/snapon-extension-bar-9-5sq-sliding/01.webp", "images/snapon-extension-bar-9-5sq-sliding/02.webp", "images/snapon-extension-bar-9-5sq-sliding/03.webp", "images/snapon-extension-bar-9-5sq-sliding/04.webp", "images/snapon-extension-bar-9-5sq-sliding/05.webp", "images/snapon-extension-bar-9-5sq-sliding/06.webp", "images/snapon-extension-bar-9-5sq-sliding/07.webp"],
+    thumbs: ["images/snapon-extension-bar-9-5sq-sliding/01-t.webp", "images/snapon-extension-bar-9-5sq-sliding/02-t.webp", "images/snapon-extension-bar-9-5sq-sliding/03-t.webp", "images/snapon-extension-bar-9-5sq-sliding/04-t.webp", "images/snapon-extension-bar-9-5sq-sliding/05-t.webp", "images/snapon-extension-bar-9-5sq-sliding/06-t.webp", "images/snapon-extension-bar-9-5sq-sliding/07-t.webp"]
+  },
+  {
     id: "snapon-extension-bar-9-5sq-yellow",
     makers: [{"maker": "Snap-on", "model": "206AFX"}, {"maker": "Snap-on", "model": "206AFXW"}, {"maker": "Snap-on", "model": "206AFXWP"}],
     title: "エクステンションバーホルダー 3/8 イエロー",
@@ -663,6 +677,20 @@ const WORKS = [
     thumb: "images/snapon-pick-tool-sgasa204c/01-t.webp",
     images: ["images/snapon-pick-tool-sgasa204c/01.webp", "images/snapon-pick-tool-sgasa204c/02.webp", "images/snapon-pick-tool-sgasa204c/03.webp", "images/snapon-pick-tool-sgasa204c/04.webp"],
     thumbs: ["images/snapon-pick-tool-sgasa204c/01-t.webp", "images/snapon-pick-tool-sgasa204c/02-t.webp", "images/snapon-pick-tool-sgasa204c/03-t.webp", "images/snapon-pick-tool-sgasa204c/04-t.webp"]
+  },
+  {
+    id: "snapon-pick-tool-asal204b",
+    makers: [{"maker": "Snap-on", "model": "ASAL204B"}],
+    title: "ロングピックツール ツールトレー",
+    category: "hand",
+    status: "販売中",
+    target: "Snap-on ASAL204B",
+    summary: "長いピックツール用のトレー型ホルダーです。ハンドルの形に合わせたくぼみで、4本が重ならずに収まります。",
+    specs: ["トレー型（引き出し用）", "4本収納"],
+    image: "images/snapon-pick-tool-asal204b/01.webp",
+    thumb: "images/snapon-pick-tool-asal204b/01-t.webp",
+    images: ["images/snapon-pick-tool-asal204b/01.webp", "images/snapon-pick-tool-asal204b/02.webp", "images/snapon-pick-tool-asal204b/03.webp", "images/snapon-pick-tool-asal204b/04.webp", "images/snapon-pick-tool-asal204b/05.webp", "images/snapon-pick-tool-asal204b/06.webp", "images/snapon-pick-tool-asal204b/07.webp"],
+    thumbs: ["images/snapon-pick-tool-asal204b/01-t.webp", "images/snapon-pick-tool-asal204b/02-t.webp", "images/snapon-pick-tool-asal204b/03-t.webp", "images/snapon-pick-tool-asal204b/04-t.webp", "images/snapon-pick-tool-asal204b/05-t.webp", "images/snapon-pick-tool-asal204b/06-t.webp", "images/snapon-pick-tool-asal204b/07-t.webp"]
   },
   {
     id: "snapon-pick-tool-sglasa204c",
