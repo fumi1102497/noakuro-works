@@ -78,6 +78,7 @@ SLUG = {
     "クイックスピンナ": "quick-spinner", "スライドヘッドハンドル": "slide-head-handle",
     "スライド式": "sliding",
     "プラグレンチ": "plug-wrench", "ラチェットアダプター": "ratchet-adapter",
+    "スタッビドライバー": "stubby-driver",
     "レンチ": "wrench", "コインドライバー": "coin-driver", "ドライバー": "driver",
     "ピックツール": "pick-tool", "ホースリムーバー": "hose-remover", "六角レンチ": "hex-key",
     "ソケットホルダー": "socket-holder", "ピンポンチ": "pin-punch", "やすり": "file",

@@ -3,7 +3,7 @@
 `python tools/build_works.py` が自動生成します。直接編集しないでください。
 文章・型番を直すのは `tools/works-data.json` です。
 
-全 103 作品 / 写真 554 枚
+全 104 作品 / 写真 562 枚
 
 ## Snap-on
 
@@ -98,82 +98,83 @@
 | 72 | 汎用ラチェットホルダー | NEPROS NBR290 / NBR290S / NBR290L / NBR290H / NBR290F / NBR290FS / NBR390A / NBR390AS / NBR390AL / NBR390AH / NBR390AF / NBR390AFL / NBRC390 / NBRC390S / NBRC390L / NBRC390F / NBRC390FS / NBR390X / NBR390 / NBR390S / NBR390L / NBR390H / NBR390F / NBR390FL / NBR390FS / NBR390JB / NBRM3 / NBR3UN / NBR490 / NBR490L | ラチェットハンドル | 販売中 | 7 | `nepros-ratchet-handle` | `ラチェットハンドル` |
 | 73 | エクステンションバーホルダー | NEPROS NTBE306 / NTBE204 / NBE3-030 / NBE3-050 / NBE3-075 / NBE3-100 / NBE3-150 / NBE3-300 / NBE2-025 / NBE2-050 / NBE2-075 / NBE2-150 | エクステンションバー | 販売中 | 5 | `nepros-extension-bar` | `エクステンションバー` |
 | 74 | プラグレンチホルダー | NEPROS プラグレンチ NB3-13SP / NB3-14SP / NB3-16SP / NB3-18SP / NB3-208SP / NTB305SPA | ソケット | 販売中 | 3 | `nepros-plug-wrench` | `プラグレンチ` |
-| 75 | スライディングT型ハンドル／ラチェットアダプターホルダー | NEPROS NBRA3 / NBHM3 | レンチ | 販売中 | 5 | `nepros-ratchet-adapter` | `ラチェットアダプター` |
-| 76 | スライドハンドルホルダー | NEPROS NBHM2 | レンチ | 販売中 | 4 | `nepros-slide-head-handle` | `スライドヘッドハンドル` |
-| 77 | 汎用レンチホルダー | NEPROS コンビネーションレンチ NM1 / NM1S / NM1H / NM11L / NM12 / NM2 / NM5 / NTM106 / NTM1S06 / NTM11L06 / NTM206 / NTM506 / NMS2 / NMS2S / NMS2L / NTMS206 / NTMS206B / NTMS212 / NTMS2S06 / NS2 / NS3 / NTS206 / NTS306 / NWM-250 / NHT-08 / NHT-10 / NHT-12 / NHT-14 / NTBNS307 / NTBNS207 | レンチ | 販売中 | 8 | `nepros-wrench` | `レンチ` |
+| 75 | スタッビドライバーホルダー | NEPROS スタッビドライバー ND3PS-2 / ND3MS-06 | ドライバー | 販売中 | 8 | `nepros-stubby-driver` | `スタッビドライバー` |
+| 76 | スライディングT型ハンドル／ラチェットアダプターホルダー | NEPROS NBRA3 / NBHM3 | レンチ | 販売中 | 5 | `nepros-ratchet-adapter` | `ラチェットアダプター` |
+| 77 | スライドハンドルホルダー | NEPROS NBHM2 | レンチ | 販売中 | 4 | `nepros-slide-head-handle` | `スライドヘッドハンドル` |
+| 78 | 汎用レンチホルダー | NEPROS コンビネーションレンチ NM1 / NM1S / NM1H / NM11L / NM12 / NM2 / NM5 / NTM106 / NTM1S06 / NTM11L06 / NTM206 / NTM506 / NMS2 / NMS2S / NMS2L / NTMS206 / NTMS206B / NTMS212 / NTMS2S06 / NS2 / NS3 / NTS206 / NTS306 / NWM-250 / NHT-08 / NHT-10 / NHT-12 / NHT-14 / NTBNS307 / NTBNS207 | レンチ | 販売中 | 8 | `nepros-wrench` | `レンチ` |
 
 ## PB SWISS TOOLS
 
 | # | 作品名 | 対応 | カテゴリ | 状態 | 枚数 | ID | 原本フォルダ |
 |---|---|---|---|---|---|---|---|
-| 78 | コインドライバーホルダー | PB SWISS TOOLS 8125.9-45 / 8126.9-45 | ドライバー | 販売中 | 5 | `pbswiss-coin-driver` | `コインドライバー` |
-| 79 | ドライバーホルダー | PB SWISS TOOLS 8190 / 8100 シリーズ | ドライバー | 販売中 | 6 | `pbswiss-driver` | `ドライバー` |
-| 80 | 六角レンチホルダー | PB SWISS TOOLS 212 シリーズ | レンチ | 販売中 | 6 | `pbswiss-hex-key` | `六角レンチ` |
-| 81 | クリップクランプツールホルダー | PB SWISS TOOLS 671.6-110 / 671.10-120 | その他 | 販売中 | 6 | `pbswiss-clip-tool` | `クリップツール` |
-| 82 | ピックツール ツールトレー | PB SWISS TOOLS 7675〜7678 シリーズ | その他 | 販売中 | 3 | `pbswiss-pick-tool` | `ピックツール` |
-| 83 | ホースリムーバー ツールトレー | PB SWISS TOOLS 7672.6-90 / 7673.6-100 | その他 | 販売中 | 5 | `pbswiss-hose-remover` | `ホースリムーバー` |
+| 79 | コインドライバーホルダー | PB SWISS TOOLS 8125.9-45 / 8126.9-45 | ドライバー | 販売中 | 5 | `pbswiss-coin-driver` | `コインドライバー` |
+| 80 | ドライバーホルダー | PB SWISS TOOLS 8190 / 8100 シリーズ | ドライバー | 販売中 | 6 | `pbswiss-driver` | `ドライバー` |
+| 81 | 六角レンチホルダー | PB SWISS TOOLS 212 シリーズ | レンチ | 販売中 | 6 | `pbswiss-hex-key` | `六角レンチ` |
+| 82 | クリップクランプツールホルダー | PB SWISS TOOLS 671.6-110 / 671.10-120 | その他 | 販売中 | 6 | `pbswiss-clip-tool` | `クリップツール` |
+| 83 | ピックツール ツールトレー | PB SWISS TOOLS 7675〜7678 シリーズ | その他 | 販売中 | 3 | `pbswiss-pick-tool` | `ピックツール` |
+| 84 | ホースリムーバー ツールトレー | PB SWISS TOOLS 7672.6-90 / 7673.6-100 | その他 | 販売中 | 5 | `pbswiss-hose-remover` | `ホースリムーバー` |
 
 ## SIGNET
 
 | # | 作品名 | 対応 | カテゴリ | 状態 | 枚数 | ID | 原本フォルダ |
 |---|---|---|---|---|---|---|---|
-| 84 | インパクトソケットホルダー | SIGNET 23381 / 23382 / 23383（17・19・21mm） | ソケット | 販売中 | 3 | `signet-impact-socket` | `インパクトソケット` |
-| 85 | ソケットホルダー 3/8セット | SIGNET 3/8 ソケットセット | ソケット | 販売中 | 3 | `signet-socket-holder-set` | `ソケットホルダー/セット` |
-| 86 | ソケットホルダー ショート | SIGNET 12133 | ソケット | 販売中 | 4 | `signet-socket-holder-short` | `ソケットホルダー/ショートソケット` |
-| 87 | ソケットホルダー ディープ | SIGNET 12431 | ソケット | 販売中 | 3 | `signet-socket-holder-deep` | `ソケットホルダー/ディープソケット` |
-| 88 | 専用設計ソケットホルダー 1/4セット | SIGNET 11135 / 11332 / 11431 | ソケット | 販売中 | 6 | `signet-socket-holder-set-6-3sq` | `ソケットホルダー/6.3sqセット` |
-| 89 | ピンポンチホルダー | SIGNET ピンポンチセット | その他 | 販売中 | 6 | `signet-pin-punch` | `ピンポンチ` |
+| 85 | インパクトソケットホルダー | SIGNET 23381 / 23382 / 23383（17・19・21mm） | ソケット | 販売中 | 3 | `signet-impact-socket` | `インパクトソケット` |
+| 86 | ソケットホルダー 3/8セット | SIGNET 3/8 ソケットセット | ソケット | 販売中 | 3 | `signet-socket-holder-set` | `ソケットホルダー/セット` |
+| 87 | ソケットホルダー ショート | SIGNET 12133 | ソケット | 販売中 | 4 | `signet-socket-holder-short` | `ソケットホルダー/ショートソケット` |
+| 88 | ソケットホルダー ディープ | SIGNET 12431 | ソケット | 販売中 | 3 | `signet-socket-holder-deep` | `ソケットホルダー/ディープソケット` |
+| 89 | 専用設計ソケットホルダー 1/4セット | SIGNET 11135 / 11332 / 11431 | ソケット | 販売中 | 6 | `signet-socket-holder-set-6-3sq` | `ソケットホルダー/6.3sqセット` |
+| 90 | ピンポンチホルダー | SIGNET ピンポンチセット | その他 | 販売中 | 6 | `signet-pin-punch` | `ピンポンチ` |
 
 ## Blue-Point
 
 | # | 作品名 | 対応 | カテゴリ | 状態 | 枚数 | ID | 原本フォルダ |
 |---|---|---|---|---|---|---|---|
-| 90 | インパクトソケットホルダー 一体型 | Blue-Point インパクトソケット 17 / 19 / 21mm | ソケット | 販売中 | 3 | `bluepoint-impact-socket-integrated` | `インパクトソケット/一体` |
-| 91 | インパクトソケットホルダー 分割型 | Blue-Point インパクトソケット 17 / 19 / 21mm | ソケット | 販売中 | 5 | `bluepoint-impact-socket-separate` | `インパクトソケット/別体` |
+| 91 | インパクトソケットホルダー 一体型 | Blue-Point インパクトソケット 17 / 19 / 21mm | ソケット | 販売中 | 3 | `bluepoint-impact-socket-integrated` | `インパクトソケット/一体` |
+| 92 | インパクトソケットホルダー 分割型 | Blue-Point インパクトソケット 17 / 19 / 21mm | ソケット | 販売中 | 5 | `bluepoint-impact-socket-separate` | `インパクトソケット/別体` |
 
 ## HAZET
 
 | # | 作品名 | 対応 | カテゴリ | 状態 | 枚数 | ID | 原本フォルダ |
 |---|---|---|---|---|---|---|---|
-| 92 | インパクトソケットホルダー | HAZET インパクトソケット 3本 | ソケット | 販売中 | 5 | `hazet-impact-socket` | `インパクトソケット` |
+| 93 | インパクトソケットホルダー | HAZET インパクトソケット 3本 | ソケット | 販売中 | 5 | `hazet-impact-socket` | `インパクトソケット` |
 
 ## TONE
 
 | # | 作品名 | 対応 | カテゴリ | 状態 | 枚数 | ID | 原本フォルダ |
 |---|---|---|---|---|---|---|---|
-| 93 | インパクトソケットホルダー | TONE インパクトソケット 17 / 19 / 21mm | ソケット | 販売中 | 3 | `tone-impact-socket` | `インパクトソケット` |
+| 94 | インパクトソケットホルダー | TONE インパクトソケット 17 / 19 / 21mm | ソケット | 販売中 | 3 | `tone-impact-socket` | `インパクトソケット` |
 
 ## VESSEL
 
 | # | 作品名 | 対応 | カテゴリ | 状態 | 枚数 | ID | 原本フォルダ |
 |---|---|---|---|---|---|---|---|
-| 94 | 電動ラチェットホルダー | VESSEL 電動ラチェット 400ER3 | ラチェットハンドル | 販売中 | 7 | `vessel-power-ratchet` | `電動ラチェット` |
-| 95 | ラチェットドライバーホルダー | VESSEL ラチェットドライバー | ドライバー | 販売中 | 5 | `vessel-ratchet-driver` | `ラチェットドライバー` |
+| 95 | 電動ラチェットホルダー | VESSEL 電動ラチェット 400ER3 | ラチェットハンドル | 販売中 | 7 | `vessel-power-ratchet` | `電動ラチェット` |
+| 96 | ラチェットドライバーホルダー | VESSEL ラチェットドライバー | ドライバー | 販売中 | 5 | `vessel-ratchet-driver` | `ラチェットドライバー` |
 
 ## ViGOR
 
 | # | 作品名 | 対応 | カテゴリ | 状態 | 枚数 | ID | 原本フォルダ |
 |---|---|---|---|---|---|---|---|
-| 96 | フィンガーラチェットホルダー | ViGOR V2941 | ラチェットハンドル | 販売中 | 4 | `vigor-finger-ratchet-v2941` | `V2941 フィンガーラチェット` |
+| 97 | フィンガーラチェットホルダー | ViGOR V2941 | ラチェットハンドル | 販売中 | 4 | `vigor-finger-ratchet-v2941` | `V2941 フィンガーラチェット` |
 
 ## ASTRO
 
 | # | 作品名 | 対応 | カテゴリ | 状態 | 枚数 | ID | 原本フォルダ |
 |---|---|---|---|---|---|---|---|
-| 97 | ユニバーサルインパクトソケットホルダー | ASTRO 78344 ユニバーサルインパクトソケット 10〜19mm | ソケット | 販売中 | 2 | `astro-impact-socket` | `インパクトソケット` |
+| 98 | ユニバーサルインパクトソケットホルダー | ASTRO 78344 ユニバーサルインパクトソケット 10〜19mm | ソケット | 販売中 | 2 | `astro-impact-socket` | `インパクトソケット` |
 
 ## アストロプロダクツ
 
 | # | 作品名 | 対応 | カテゴリ | 状態 | 枚数 | ID | 原本フォルダ |
 |---|---|---|---|---|---|---|---|
-| 98 | 電動ラチェットホルダー | アストロプロダクツ 電動ラチェット | ラチェットハンドル | 販売中 | 8 | `astroproducts-power-ratchet` | `電動ラチェット` |
-| 99 | インパクトソケットホルダー | アストロプロダクツ インパクトソケット 17 / 19 / 21mm | ソケット | 販売中 | 5 | `astroproducts-impact-socket` | `インパクトソケット` |
+| 99 | 電動ラチェットホルダー | アストロプロダクツ 電動ラチェット | ラチェットハンドル | 販売中 | 8 | `astroproducts-power-ratchet` | `電動ラチェット` |
+| 100 | インパクトソケットホルダー | アストロプロダクツ インパクトソケット 17 / 19 / 21mm | ソケット | 販売中 | 5 | `astroproducts-impact-socket` | `インパクトソケット` |
 
 ## 汎用 / その他
 
 | # | 作品名 | 対応 | カテゴリ | 状態 | 枚数 | ID | 原本フォルダ |
 |---|---|---|---|---|---|---|---|
-| 100 | 汎用モンキーレンチホルダー | 各社モンキーレンチ | レンチ | 販売中 | 6 | `universal-adjustable-wrench-holder` | `$モンキーレンチホルダー` |
-| 101 | プライヤー・ペンチ汎用ホルダー 45° | 各社プライヤー・ペンチ | プライヤー | 販売中 | 5 | `universal-plier-holder-45deg` | `$プライヤーホルダー/45deg` |
-| 102 | プライヤー・ペンチ汎用ホルダー 背高 | 各社プライヤー・ペンチ | プライヤー | 販売中 | 7 | `universal-plier-holder-high` | `$プライヤーホルダー/high` |
-| 103 | カスタムグリップ | ラチェット・ドライバーなどのグリップ交換用 | グリップ | 販売中 | 11 | `universal-grip` | `$GRIP` |
+| 101 | 汎用モンキーレンチホルダー | 各社モンキーレンチ | レンチ | 販売中 | 6 | `universal-adjustable-wrench-holder` | `$モンキーレンチホルダー` |
+| 102 | プライヤー・ペンチ汎用ホルダー 45° | 各社プライヤー・ペンチ | プライヤー | 販売中 | 5 | `universal-plier-holder-45deg` | `$プライヤーホルダー/45deg` |
+| 103 | プライヤー・ペンチ汎用ホルダー 背高 | 各社プライヤー・ペンチ | プライヤー | 販売中 | 7 | `universal-plier-holder-high` | `$プライヤーホルダー/high` |
+| 104 | カスタムグリップ | ラチェット・ドライバーなどのグリップ交換用 | グリップ | 販売中 | 11 | `universal-grip` | `$GRIP` |

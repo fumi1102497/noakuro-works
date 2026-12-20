@@ -37,7 +37,7 @@ GitHub Pages ＋ 独自ドメイン **https://noakuro.com** で公開中。
 **同じことを再び試さないこと。**
 
 ### 画面に出す言葉
-お客さま向けの文言では「作品」ではなく **「ホルダー」** を使う（見出しは「制作ホルダー一覧」、件数は「103 点」）。
+お客さま向けの文言では「作品」ではなく **「ホルダー」** を使う（見出しは「制作ホルダー一覧」、件数は「104 点」）。
 `works-data.json` / `works.js` / 作品ID といった**データ側の呼び方は「作品」のまま**なので、混同しないこと。
 
 ### 出品URLの方針
@@ -101,7 +101,7 @@ README.md               差し替え箇所と GitHub Pages の公開手順
 
 ## 3. 作品データ
 
-現在 **103作品 / 写真554枚**。データは2つのファイルを `tools/build_works.py` が合体させて `js/works.js` を作る。
+現在 **104作品 / 写真562枚**。データは2つのファイルを `tools/build_works.py` が合体させて `js/works.js` を作る。
 
 | ファイル | 中身 | 誰が作るか |
 |---|---|---|
@@ -158,7 +158,7 @@ Snap-on 212SFSMY / 212FSMSY / …        ← 工具名が要らなければメ�
 | breaker | ブレーカーバー | 2 |
 | extension | エクステンションバー | 15 |
 | socket | ソケット | 22 |
-| driver | ドライバー | 12 |
+| driver | ドライバー | 13 |
 | wrench | レンチ | 11 |
 | torque | トルクレンチ | 2 |
 | plier | プライヤー | 2 |
@@ -192,7 +192,7 @@ Snap-on 212SFSMY / 212FSMSY / …        ← 工具名が要らなければメ�
 
 ### メーカー（`MAKER_ORDER` の順）
 
-Snap-on 51 / Ko-ken 14 / NEPROS 7 / PB SWISS TOOLS 6 / SIGNET 6 / KTC 5 / 汎用・その他 4 /
+Snap-on 51 / Ko-ken 14 / NEPROS 8 / PB SWISS TOOLS 6 / SIGNET 6 / KTC 5 / 汎用・その他 4 /
 Blue-Point 2 / VESSEL 2 / アストロプロダクツ 2 / HAZET 1 / TONE 1 / ViGOR 1 / ASTRO 1
 
 ※ **ASTRO と アストロプロダクツは別メーカー**なので統合しない。
@@ -291,7 +291,7 @@ python tools/build_images.py --force  # 全部作り直す
 
 ## 6. 公開までの残り作業
 
-- [x] 作品写真の反映 — 103作品 / 554枚（EXIF削除済み）
+- [x] 作品写真の反映 — 104作品 / 562枚（EXIF削除済み）
 - [x] 詳細モーダルのギャラリー表示
 - [x] メーカー＋カテゴリの2軸フィルタ
 - [x] ショップ欄の出品者ページURL（メルカリ・ヤフオクとも設定済み）

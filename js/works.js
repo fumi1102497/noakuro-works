@@ -1043,6 +1043,20 @@ const WORKS = [
     thumbs: ["images/nepros-plug-wrench/01-t.webp", "images/nepros-plug-wrench/02-t.webp", "images/nepros-plug-wrench/03-t.webp"]
   },
   {
+    id: "nepros-stubby-driver",
+    makers: [{"maker": "NEPROS", "model": "ND3PS-2"}, {"maker": "NEPROS", "model": "ND3MS-06"}],
+    title: "スタッビドライバーホルダー",
+    category: "driver",
+    status: "販売中",
+    target: "NEPROS スタッビドライバー ND3PS-2 / ND3MS-06",
+    summary: "スタッビドライバー2本を向かい合わせに収めるトレー型のホルダーです。",
+    specs: ["トレー型（引き出し用）", "2本を向かい合わせに収納"],
+    image: "images/nepros-stubby-driver/01.webp",
+    thumb: "images/nepros-stubby-driver/01-t.webp",
+    images: ["images/nepros-stubby-driver/01.webp", "images/nepros-stubby-driver/02.webp", "images/nepros-stubby-driver/03.webp", "images/nepros-stubby-driver/04.webp", "images/nepros-stubby-driver/05.webp", "images/nepros-stubby-driver/06.webp", "images/nepros-stubby-driver/07.webp", "images/nepros-stubby-driver/08.webp"],
+    thumbs: ["images/nepros-stubby-driver/01-t.webp", "images/nepros-stubby-driver/02-t.webp", "images/nepros-stubby-driver/03-t.webp", "images/nepros-stubby-driver/04-t.webp", "images/nepros-stubby-driver/05-t.webp", "images/nepros-stubby-driver/06-t.webp", "images/nepros-stubby-driver/07-t.webp", "images/nepros-stubby-driver/08-t.webp"]
+  },
+  {
     id: "nepros-ratchet-adapter",
     makers: [{"maker": "NEPROS", "model": "NBRA3"}, {"maker": "NEPROS", "model": "NBHM3"}],
     title: "スライディングT型ハンドル／ラチェットアダプターホルダー",
